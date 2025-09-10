@@ -1,0 +1,24 @@
+{
+    "changelogs": [
+        {
+            "text": "Versão 2.1: Lançamento oficial com melhorias de performance e interface.",
+            "type": 0
+        },
+        {
+            "text": "Adicionado suporte para o OptiFine HD U M5, otimizando gráficos e FPS.",
+            "type": 0
+        },
+        {
+            "text": "Corrigido um bug raro que causava travamentos ao entrar em servidores.",
+            "type": 1
+        },
+        {
+            "text": "Modificado o menu de mods para um visual mais moderno e limpo.",
+            "type": 2
+        },
+        {
+            "text": "Removido o sistema de notícias antigo e substituído por um mais eficiente.",
+            "type": 3
+        }
+    ]
+}
